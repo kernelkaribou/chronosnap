@@ -13,7 +13,7 @@ anyio==4.16.0
     #   fastapi
     #   starlette
     #   watchfiles
-backports-zstd==1.8.0
+backports-zstd==1.8.1
     # via py7zr
 brotli==1.2.1
     # via py7zr
@@ -61,7 +61,7 @@ rarfile==4.5
     # via -r requirements.in
 starlette==1.10.0
     # via fastapi
-texttable==1.7.3
+texttable==1.7.4
     # via py7zr
 typing-extensions==4.16.0
     # via
@@ -75,7 +75,7 @@ typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
     # via -r requirements.in
 uvloop==0.23.0
     # via uvicorn
